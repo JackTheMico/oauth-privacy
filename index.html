@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lieer-gmail — Privacy Policy / 隐私声明</title>
+<style>
+  body { max-width: 42rem; margin: 3rem auto; padding: 0 1.25rem; font-family: -apple-system, "Segoe UI", "Noto Sans SC", sans-serif; line-height: 1.7; color: #222; }
+  h1 { font-size: 1.5rem; } h2 { font-size: 1.1rem; margin-top: 2rem; }
+  .muted { color: #666; font-size: .9rem; }
+  code { background: #f3f3f3; padding: .1rem .3rem; border-radius: .2rem; }
+</style>
+</head>
+<body>
+<h1>lieer-gmail — Privacy Policy / 隐私声明</h1>
+<p class="muted">Last updated / 最后更新：2026-12-02</p>
+
+<h2>What this application is / 这是什么应用</h2>
+<p>
+  <strong>lieer-gmail</strong> is a private, single-user desktop tool (the open-source program
+  <a href="https://github.com/gauteh/lieer">Lieer / gmailieer</a>) used by its owner to synchronize
+  their own Gmail mailbox with a local Maildir/notmuch mail store on their personal computer.
+  It is not distributed to or used by any other person.
+</p>
+<p>
+  <strong>lieer-gmail</strong> 是仅供其所有者个人使用的桌面工具（开源程序 Lieer / gmailieer），
+  用于把本人 Gmail 邮箱同步到本机的 Maildir/notmuch 邮件库。该应用不对外分发，也没有其他用户。
+</p>
+
+<h2>Data accessed / 访问的数据</h2>
+<p>
+  With the account owner's explicit consent, the application accesses only that owner's own Gmail
+  data through the Gmail API, limited to the scopes <code>gmail.readonly</code>,
+  <code>gmail.labels</code> and <code>gmail.modify</code>. This is used solely to download messages,
+  map Gmail labels to local tags, and apply the owner's local changes (such as read/starred state)
+  back to their own mailbox.
+</p>
+
+<h2>Data storage and sharing / 数据存储与共享</h2>
+<p>
+  All data stays on the owner's computer. Messages are stored locally in a Maildir; OAuth
+  credentials are stored locally in <code>~/.credentials.gmailieer.json</code>. No data is sent to
+  the developer, sold, shared, or used for advertising, analytics or profiling. No third-party
+  servers are involved other than Google's own Gmail API endpoints.
+</p>
+
+<h2>Data retention and deletion / 数据保留与删除</h2>
+<p>
+  The owner can delete local mail and credentials at any time; removing
+  <code>~/.credentials.gmailieer.json</code> and revoking access at
+  <a href="https://myaccount.google.com/permissions">Google Account permissions</a> ends all access.
+</p>
+
+<h2>Contact / 联系方式</h2>
+<p>Email: <a href="mailto:dlwxxxdlw@gmail.com">dlwxxxdlw@gmail.com</a></p>
+</body>
+</html>
